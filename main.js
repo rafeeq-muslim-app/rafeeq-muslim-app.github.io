@@ -20474,7 +20474,7 @@ function hlFind(ev, a) {
   // src/config.ts
   var RF_WEB = typeof window.RFApp === "undefined";
   var RF_DL_URL = "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/latest/download/rafeeq-muslim.apk";
-  var SHARE_LINK = "https://files.instinct.com/mtlbs6td7ovm";
+  var SHARE_LINK = "https://rafeeq-muslim-app.github.io/";
   var SHARE_APP_NAME = "\u0631\u0641\u064A\u0642 \u0627\u0644\u0645\u0633\u0644\u0645";
   var SHARE_BLURB = "\u062A\u0637\u0628\u064A\u0642 \u064A\u0630\u0643\u0651\u0631\u0643 \u0628\u0627\u0644\u0644\u0647: \u0623\u0630\u0643\u0627\u0631 \u0648\u0642\u0631\u0622\u0646 \u0648\u0645\u0648\u0627\u0642\u064A\u062A \u0627\u0644\u0635\u0644\u0627\u0629 \u0648\u0623\u0633\u0626\u0644\u0629 \u062F\u064A\u0646\u064A\u0629 \u0648\u0642\u0635\u0635 \u0648\u062F\u0631\u0648\u0633 \u0641\u064A \u0645\u0643\u0627\u0646 \u0648\u0627\u062D\u062F.";
   var SHARE_DL_LABEL = "\u0644\u0644\u062A\u062D\u0645\u064A\u0644:";
