@@ -20480,6 +20480,7 @@ function hlFind(ev, a) {
   var SHARE_DL_LABEL = "\u0644\u0644\u062A\u062D\u0645\u064A\u0644:";
   var ANNOUNCE_URL = "https://raw.githubusercontent.com/rafeeq-muslim-app/rafeeq-announce/main/announce-test.json";
   var APP_VERSION = 62;
+  var UPDATES_ON = false;
 
   // src/shareCard.ts
   function buildShareMsg(text, src) {
@@ -23479,7 +23480,7 @@ function rfDlV166(v) {
         if (!r.ok) throw new Error("http");
         const j3 = await r.json();
         if (!Number.isInteger(j3.version) || j3.version < 1) throw new Error("format");
-        if (j3.version > APP_VERSION) {
+        if (UPDATES_ON && j3.version > APP_VERSION) {
           const u = new URL(j3.link);
           if (u.protocol !== "https:" || typeof j3.message !== "string" || !j3.message.trim()) throw new Error("format");
           let apk, sha;
@@ -29825,7 +29826,7 @@ on && !fUrl && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { className:
               /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("a", { href: RF_DL_URL, children: "\u062A\u062D\u0645\u064A\u0644" })
             ] }),
             "\u0627\u0644\u0625\u0635\u062F\u0627\u0631: ",
-            APP_VERSION
+            "1.0"
           ] })
         ] })
       ] }),
